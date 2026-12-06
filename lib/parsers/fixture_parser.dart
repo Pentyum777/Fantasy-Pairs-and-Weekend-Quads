@@ -9,7 +9,7 @@ class FixtureParser {
 
   FixtureParser(this.dfsMap);
 
-  List<AflFixture> parse(Uint8List bytes) {
+  List<AflFixture> parse(Uint8List bytes, [int defaultYear = 2026]) {
     print("DEBUG: FixtureParser.parse() called");
     print("DEBUG: bytes length = ${bytes.length}");
 
@@ -71,8 +71,6 @@ class FixtureParser {
       print("❌ DEBUG: Missing required columns in fixture sheet");
       return fixtures;
     }
-
-    const int defaultYear = 2026;
 
     for (int r = 1; r < sheet.rows.length; r++) {
       final row = sheet.rows[r];

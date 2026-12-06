@@ -61,7 +61,7 @@ class FixtureRepository {
       // ⭐ NEW: Pass DFS map into parser
       final parser = FixtureParser(AFLFantasyService.dfsMap);
 
-      final parsedFixtures = parser.parse(bytes);
+      final parsedFixtures = parser.parse(bytes, season);
 
       fixturesBySeason[season] = parsedFixtures;
 

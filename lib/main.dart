@@ -82,6 +82,7 @@ class _MyAppState extends State<MyApp> {
 
   Future<void> _loadAllFixtures() async {
     await fixtureRepo.loadFixturesFromExcelFile('assets/afl_fixtures_2026.xlsx');
+    await fixtureRepo.loadFixturesFromExcelFile('assets/afl_fixtures_2027.xlsx');
   }
 
   // ── Login screen ────────────────────────────────────────────────────────────
@@ -190,7 +191,7 @@ class _MyAppState extends State<MyApp> {
                   );
 
                   return HomeScreen(
-                    seasons:               const [2026],
+                    seasons:               const [2026, 2027],
                     fixtureRepo:           fixtureRepo,
                     playerRepo:            playerRepo,
                     fantasyService:        fantasyService,
